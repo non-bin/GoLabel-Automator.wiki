@@ -1,17 +1,17 @@
-### `ERROR: Port 80 is already in use`
-
-- Is the application is already running?
-- Is another server running?
-- Change `defaultPort` in `config.json` to a different port. like `8080` or `3000`
-- Run `run.bat 8080` or `node src/server.js 8080` to run the server on port `8080`
-
-### Inverse labels
+### Inverse Labels Don't Look Right
 
 Issue | Solution
 -|-
 Background is fuzzy | Turn up `inverseSettings.darkness`
 Text is unclear | Turn down `inverseSettings.darkness`
 Label has lines through it | Turn down `inverseSettings.speed`
+
+### `ERROR: Port 80 is already in use`
+
+- Is the application is already running?
+- Is another server running?
+- Change `defaultPort` in `config.json` to a different port. like `8080` or `3000`
+- Run `run.bat 8080` or `node src/server.js 8080` to run the server on port `8080`
 
 ### `Node.js is not installed` or `node is not recognized as an internal or external command`
 
