@@ -24,16 +24,30 @@ Retest Period* | Optional. If left blank, defaults to 12. Number of months befor
 
 ## Previewing Labels
 
-Below the input area and action bar, you will find the preview table. Here you can see the content of each label before it is printed, as well as edit and delete individual entries.
+Below the input area and Action Bar, you will find the preview table. Here you can see the content of each label before it is printed, as well as edit and delete individual entries.
 
-## Edit a Specific Label
+### Edit a Specific Label
 
 To edit a specific label, scroll down to the preview table and type into the field you would like to change.
 
-## Add a Single Custom Label
+### Add a Single Custom Label
 
 To add a single custom label, enter some data into the bottom row of the preview table.
 
-## Remove a Specific Label
+### Remove a Specific Label
 
 To remove a label, click the X to the right of its entry in the preview table.
+
+## Printing Labels
+
+Above the preview table, and below the input area is a row of buttons called the Action Bar.
+
+Button | Description
+-|-
+🔲Print | Print now, Black on White
+🔳Print | Print now, White on Black
+Label Style | Defaults to `Large`, selects which variant of the label to print
+Add to Batch | See [Batch Printing](Batch-Printing)
+Clear | Clear all fields, and the preview table
+
+## Batch Printing
