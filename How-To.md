@@ -8,7 +8,7 @@
 
 - Connect to the server at the address shown on the server output window, either on the same machine or on a different machine on the same network
 - Select either `Test Tag` or `Stock Tag` from the dropdown menu in the top right
-- Fill in required fields
+- Fill in the required fields
 
 Field | Description | Example
 -|-|-
@@ -51,3 +51,11 @@ Add to Batch | See [Batch Printing](#Batch-Printing)
 Clear | Clear all fields, and the preview table
 
 ## Batch Printing
+
+The Batch Printing feature allows an operator to define multiple sets of labels and save them to the batch table, without immediately printing them.
+This is especially useful to avoid wasting material on printing unnecessary leaders when printing white on black.
+
+- Fill in the required fields in the input area
+- Click `Add to Batch` in the Action Bar
+- Repeat for all needed labels
+- Use the Batch Printing action bar to define the label variant and print
