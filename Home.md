@@ -15,4 +15,6 @@ Run the application:
 - If SmartScreen pops up, press `More Info` then `Run Anyway` 
 - Connect to the server at the address shown on the output window, either on the same machine or on a different machine on the same network
 
+If you have any trouble, check the [Troubleshooting Page](./Troubleshooting)
+
 Now you're ready to [Print Your First Labels](./How-To)
