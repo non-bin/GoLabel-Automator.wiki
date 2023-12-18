@@ -47,7 +47,7 @@ Button | Description
 🔲Print | Print now, Black on White
 🔳Print | Print now, White on Black
 Label Style | Defaults to `Large`, selects which variant of the label to print
-Add to Batch | See [Batch Printing](Batch-Printing)
+Add to Batch | See [Batch Printing](#Batch-Printing)
 Clear | Clear all fields, and the preview table
 
 ## Batch Printing
