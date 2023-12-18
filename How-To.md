@@ -65,3 +65,5 @@ This is especially useful to avoid wasting material on printing unnecessary lead
 - Click `Add to Batch` in the Action Bar
 - Repeat for all needed labels
 - Use the Batch Printing action bar to define the label variant and print
+
+Check out the [Configuration](../configuration) page for more options, or the [Other Utilities](../other-utilities) page for other extra unrelated features
