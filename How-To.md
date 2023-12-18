@@ -45,7 +45,7 @@ Above the preview table, and below the input area is a row of buttons called the
 Button | Description
 -|-
 🔲Print | Print now, Black on White
-🔳Print | Print now, White on Black
+🔳Print | Print now, White on Black (See [Inverse Printing](../Inverse-Printing))
 Label Style | Defaults to `Large`, selects which variant of the label to print
 Add to Batch | See [Batch Printing](#Batch-Printing)
 Clear | Clear all fields, and the preview table
