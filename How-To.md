@@ -26,6 +26,10 @@ Retest Period* | Optional. If left blank, defaults to 12. Number of months befor
 
 Below the input area and Action Bar, you will find the preview table. Here you can see the content of each label before it is printed, as well as edit and delete individual entries.
 
+### Navigating
+
+You can press `Tab` to go to the next cell to the right, and `Enter` to move to the one below. This also means you can focus the first barcode field, scan a barcode, and it will be entered into the cell and progress to the barcode on the row below, allowing for bulk barcode scanning.
+
 ### Edit a Specific Label
 
 To edit a specific label, scroll down to the preview table and type into the field you would like to change.
