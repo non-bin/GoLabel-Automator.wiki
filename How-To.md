@@ -1,3 +1,5 @@
+If you have any trouble, check the [Troubleshooting Page](./Troubleshooting)
+
 ## Start The Server
 
 - Plug in your printer
